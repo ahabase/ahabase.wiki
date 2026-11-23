@@ -4,7 +4,7 @@ The open door to an ahabase knowledge workspace - the grid4d format, the shared 
 
 ## What this wiki holds
 
-The ahabase knowledge tree as wiki pages: concept blueprints (ontology), implementation blueprints, patterns, issues, ideas, active stories, and SubEpic knowledge. Archived stories, the archive, and generated projections are not published here.
+The ahabase knowledge tree as wiki pages: concept blueprints (ontology), implementation blueprints, patterns, issues, ideas, active stories, and SubEpic knowledge. Archived stories, the archive, and generated projections are not published here. Every page is named by its unique document name; links between pages use the bare name.
 
 ## How it is maintained
 
